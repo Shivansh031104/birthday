@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-const base = "/";
+const base = "/birthday/";
 const personalPhotos = [
   {
     url: `${base}photos/1.jpeg`,
@@ -13,7 +13,7 @@ const personalPhotos = [
     rotation: 2,
   },
   {
-    url: `${base}photos/3.jpg`,
+    url: `${base}photos/3.jpeg`,
     caption: "You light up my whole world. 🕯️🔥",
     rotation: -1,
   },
