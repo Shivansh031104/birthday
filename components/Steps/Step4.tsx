@@ -1,14 +1,14 @@
 import React, { useState } from 'react';
-const base = import.meta.env.BASE_URL;
 
+const base = "/";
 const personalPhotos = [
   {
-    url: `${base}photos/1.jpg`,
+    url: `${base}photos/1.jpeg`,
     caption: "That smile is pure magic. ✨",
     rotation: -2,
   },
   {
-    url: `${base}photos/2.jpg`,
+    url: `${base}photos/2.jpeg`,
     caption: "Beautiful moments, forever captured. 🏛️💖",
     rotation: 2,
   },
